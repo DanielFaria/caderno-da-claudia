@@ -24,7 +24,7 @@ npm test        # 79 testes, incluindo uma bateria no vendas.csv do case (dados 
 npm run build   # site estático em dist/
 ```
 
-## Rodar com Docker
+## Rodar com o Docker
 
 ```bash
 #Os comandos devem ser executados dentro da pasta do projeto.
