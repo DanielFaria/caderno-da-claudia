@@ -24,6 +24,14 @@ npm test        # 79 testes, incluindo uma bateria no vendas.csv do case (dados 
 npm run build   # site estático em dist/
 ```
 
+## Rodar com Docker
+
+```bash
+#Os comandos devem ser executados dentro da pasta do projeto.
+docker build -t caderno-da-claudia .  #Cria a imagem 
+docker run --rm -it -p 5173:5173 caderno-da-claudia #Executa a imagem com a aplicação.
+```
+
 ## Como funciona
 
 ```
